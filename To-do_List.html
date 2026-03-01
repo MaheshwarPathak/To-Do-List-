@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="To-Do_List.css" />
+</head>
+<body>
+
+<div class="gradient-bg">
+  <div class="card">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">✨</div>
+      <div>
+        <h1>My To-Do List</h1>
+        <p>Stay focused, get things done.</p>
+      </div>
+    </div>
+
+    <!-- Input -->
+    <div class="input-row">
+      <input id="taskInput" placeholder="What needs to be done?" />
+      <button id="addBtn">+</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="completed">Done</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <span>Total: <b id="total">0</b></span>
+      <span>Active: <b id="active">0</b></span>
+      <span>Done: <b id="done">0</b></span>
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+    </div>
+
+    <hr />
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+
+    <!-- Empty -->
+    <p id="empty" class="empty">No tasks yet — add one above!</p>
+
+  </div>
+</div>
+
+<script src="To-Do_List.js"></script>
+</body>
+</html>
